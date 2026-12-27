@@ -47,11 +47,11 @@ Yu.**
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [2026년 회고록: 대학교 1학년을 돌아보며](https://blog.wlstmd.cloud/60)
 - [Istio란? 서비스 메시로 마이크로서비스 트래픽 관리하기](https://blog.wlstmd.cloud/59)
 - [MCP란 무엇일까? AI가 외부 도구와 연결되는 표준, Model Context Protocol](https://blog.wlstmd.cloud/58)
 - [전자 서명과 PKI, 공개키를 어떻게 믿을 수 있을까?](https://blog.wlstmd.cloud/57)
 - [비밀번호와 계정을 노리는 대표적인 공격 기법 정리](https://blog.wlstmd.cloud/56)
-- [EKS Fargate에서 Fluent Bit으로 CloudWatch Logs에 로그 수집하기](https://blog.wlstmd.cloud/55)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- <details>
