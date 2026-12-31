@@ -3,7 +3,7 @@
 **Jinseung\
 Yu.**
 
-19yo Korean cloud engineer & backend programmer.\
+20yo Korean cloud engineer & backend programmer.\
 ✉️ mailto:wlstmd@wlstmd.cloud / 🔗 https://wlstmd.cloud
 
 > [!NOTE]
